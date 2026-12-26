@@ -1,0 +1,7 @@
+Flask
+gunicorn
+opencv-python-headless
+onnxruntime
+numpy<2
+scikit-learn
+joblib
