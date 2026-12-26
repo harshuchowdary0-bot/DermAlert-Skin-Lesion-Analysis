@@ -195,15 +195,6 @@ no 3.10 wheels past 1.16.3, and the build uses `--only-binary=:all:`.
 
 ---
 
-## Local Installation & Setup
-
-```bash
-git clone https://github.com/AayushiKumari-tech/DermAlert-Framework.git
-cd DermAlert-Framework
-pip install -r requirements.txt
-python app.py
-```
-
 ## Author
 
-* Developed by **Aayushi Kumari** - B.Tech CSE (6th Sem)
+* Developed by **B Harshitha** - B.Tech CSE (6th Sem)
